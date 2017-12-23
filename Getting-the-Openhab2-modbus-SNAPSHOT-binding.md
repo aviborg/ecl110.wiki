@@ -17,3 +17,7 @@ Move down:
 Create the jar:
 
 `jar cf org.openhab.binding.modbus.jar org.openhab.binding.modbus`
+
+`cd ../io`
+
+`jar cf org.openhab.io.transport.modbus.jar org.openhab.io.transport.modbus`
