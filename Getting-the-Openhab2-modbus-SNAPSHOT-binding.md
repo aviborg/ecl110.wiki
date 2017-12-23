@@ -1,23 +1,17 @@
-In the openhabian command prompt create a working dir for the snapshot:
+Uninstall old modbus binding
 
-`cd ~`
+Edit in `/etc/openhab2/services/addons.cfg`:
 
-`mkdir OH2modbus`
+`remote=true` (make sure not commented)
 
-`cd OH2modbus`
+Copy *.jar files to `/usr/share/openhab2/addons`
 
-Clone the snapshot branch:
+Make sure *.jar files are executable: `chmod +x *.jar`
 
-`git clone -b modbus-openhab2-native-binding https://github.com/ssalonen/openhab2-addons.git`
+Check the log: http://hab:9001 for this:
 
-Move down:
+<code>2017-12-23 10:51:26.210 [INFO ] [rt.modbus.internal.ModbusManagerImpl] - Modbus manager activated
 
-`cd openhab2-addons/addons/binding/`
+<code>2017-12-23 10:51:26.289 [INFO ] [modbus.internal.ModbusHandlerFactory] - Setting manager: org.openhab.io.transport.modbus.internal.ModbusManagerImpl@b33386
 
-Create the jar:
 
-`jar cf org.openhab.binding.modbus.jar org.openhab.binding.modbus`
-
-`cd ../io`
-
-`jar cf org.openhab.io.transport.modbus.jar org.openhab.io.transport.modbus`
