@@ -1,4 +1,11 @@
-Uninstall old modbus binding
+Uninstall old modbus binding.
+
+Open openhab console:
+`openhab-cli console` (default username: openhab, password: habopen)
+
+Install serial transport: `feature:install openhab-transport-serial`
+
+Close openhab console `logout`
 
 Edit in `/etc/openhab2/services/addons.cfg`:
 
