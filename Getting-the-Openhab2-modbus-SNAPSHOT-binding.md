@@ -11,7 +11,7 @@ Edit in `/etc/openhab2/services/addons.cfg`:
 
 `remote=true` (make sure not commented)
 
-Copy *.jar files to `/usr/share/openhab2/addons`
+Copy *.jar files (copy for 2.2.0 here: https://github.com/aviborg/ecl110/tree/master/OH2) to `/usr/share/openhab2/addons`
 
 Make sure *.jar files are executable: `chmod +x *.jar`
 
