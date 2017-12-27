@@ -21,4 +21,4 @@ Check the log: http://hab:9001 for this: (Restart openhab if necessary: `sudo sy
 
 <code>2017-12-23 10:51:26.289 [INFO ] [modbus.internal.ModbusHandlerFactory] - Setting manager: org.openhab.io.transport.modbus.internal.ModbusManagerImpl@b33386
 
-Eaxample files (items, things etc.) here: https://github.com/aviborg/ecl110/tree/master/OH2
+Example files (items, things etc.) here: https://github.com/aviborg/ecl110/tree/master/OH2
